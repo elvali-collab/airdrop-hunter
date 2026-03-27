@@ -135,8 +135,6 @@ Configure scheduled trigger:
 2. Set trigger: Daily at 10:00 AM (configurable)
 3. Configure output: Chat / Telegram / Discord
 
-See [SKILL.md](airdrop-hunter/SKILL.md) for detailed configuration.
-
 ---
 
 ## Project Structure
@@ -152,13 +150,6 @@ airdrop-hunter/
 
 ---
 
-## Resources
-
-- [Evaluation Criteria](airdrop-hunter/references/evaluation-criteria.md) - Detailed grading methodology
-- [Trusted Sources](airdrop-hunter/references/trusted-sources.md) - Where to find airdrop alpha
-
----
-
 ## Disclaimer
 
 **This tool is for informational purposes only. Not financial advice.**
@@ -171,12 +162,6 @@ airdrop-hunter/
 
 ---
 
-## License
-
-MIT License - See [LICENSE](LICENSE) for details.
-
----
-
 ## Contributing
 
 Contributions welcome! Please:
@@ -186,8 +171,4 @@ Contributions welcome! Please:
 
 ---
 
-## Support
-
-- Open an issue for bugs
-- Join discussions for feature requests
-- Star the repo if you find it useful!
+## Maintainer: Antalpha AI Team
